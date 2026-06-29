@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tercera defensa del cinturón — Kyokushin Castellón</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .articulo { max-width: 780px; }
+    .articulo-fecha { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--red); margin-bottom: 1.5rem; display: block; }
+    .articulo img { width: 100%; display: block; margin: 2.5rem 0; filter: grayscale(20%) brightness(0.85); }
+    .articulo p { font-size: 1.05rem; color: var(--muted); line-height: 1.9; margin-bottom: 1.5rem; max-width: 100%; }
+    .articulo p strong { color: #fff; font-weight: 600; }
+    .articulo-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 3rem 0; border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); padding: 2.5rem 0; }
+    .stat-num { font-family: 'Teko', sans-serif; font-size: 3.5rem; color: var(--red); line-height: 1; }
+    .stat-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-top: 0.3rem; }
+    .volver { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 3rem; transition: color 0.25s; }
+    .volver:hover { color: var(--red); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="../index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../sensei.html">El Sensei</a></li>
+      <li><a href="../galeria.html">Galería</a></li>
+      <li><a href="../noticias.html" class="active">Noticias</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MINI HERO -->
+  <div class="mini-hero">
+    <span class="eyebrow">Noticias · Marzo 2026</span>
+    <h1>EL REY DEL LOWKICK SIGUE INVICTO</h1>
+  </div>
+
+  <!-- ARTÍCULO -->
+  <section>
+    <a href="../noticias.html" class="volver">← Volver a Noticias</a>
+    <div class="articulo">
+      <span class="articulo-fecha">11 de marzo de 2026</span>
+
+      <img src="../img/foto-02.jpg" alt="Pedro Eugenio Granjo tercera defensa cinturón Lowkick Championship">
+
+      <p><strong>Granjo arrasa y reafirma su reinado.</strong> Pedro Eugenio Granjo volvió a demostrar por qué es el hombre a batir en Lowkick Championship. El luchador español firmó una actuación demoledora en su tercera defensa del cinturón, consolidándose como número 1 del ranking mundial de la organización y reafirmando su dominio absoluto en el circuito.</p>
+
+      <p>Con su característico estilo agresivo y unos low kicks devastadores, Granjo impuso su ritmo desde el primer momento y volvió a dejar claro que su reinado no es casualidad: es el resultado de años de trabajo, potencia y mentalidad de campeón.</p>
+
+      <div class="articulo-stats">
+        <div>
+          <div class="stat-num">3</div>
+          <div class="stat-label">Defensas del cinturón</div>
+        </div>
+        <div>
+          <div class="stat-num">6</div>
+          <div class="stat-label">Victorias · Invicto</div>
+        </div>
+        <div>
+          <div class="stat-num">1.6M</div>
+          <div class="stat-label">Visualizaciones en 48h</div>
+        </div>
+      </div>
+
+      <img src="../img/foto-07.jpg" alt="Andy Souwer junto a Pedro Eugenio Granjo">
+
+      <p>La magnitud del momento quedó reflejada también fuera del ring. La leyenda del kickboxing <strong>Andy Souwer</strong>, doble campeón del K-1 World MAX, quiso fotografiarse con el campeón español tras el combate — un gesto de respeto que simboliza el reconocimiento internacional que está alcanzando Granjo.</p>
+
+      <p>El impacto fue inmediato en redes: el vídeo del combate superó <strong>1,6 millones de visualizaciones en apenas dos días</strong>. Tres defensas del cinturón. Número 1 del ranking. Invicto con 6 victorias. Pedro Eugenio Granjo manda en Lowkick Championship y su reinado está más vivo que nunca.</p>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

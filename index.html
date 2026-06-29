@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyokushin Castellón — Club de Artes Marciales</title>
+  <meta name="description" content="Club de Kyokushin Karate, Kickboxing, Muay Thai, MMA y Lowkick en Castellón de la Plana. Entrenado por Pedro Eugenio Granjo, Nº1 ranking mundial Lowkick Championship.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-wrapper {
+      height: 300vh;
+      position: relative;
+    }
+    .hero {
+      position: sticky;
+      top: 0;
+    }
+    /* Estado inicial: imagen visible, texto oculto */
+    .hero-bg    { opacity: 1; }
+    .hero-content { opacity: 0; transform: translateY(60px); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="sensei.html">El Sensei</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="noticias.html">Noticias</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO (wrapper de 300vh para scroll bloqueado) -->
+  <div class="hero-wrapper">
+    <div class="hero">
+      <div class="hero-bg" id="hero-bg-1"></div>
+      <div class="hero-bg" id="hero-bg-2" style="background-image:url('img/foto-07.jpg'); opacity:0;"></div>
+      <div class="hero-content">
+        <span class="eyebrow">Castellón de la Plana · Artes Marciales de Élite</span>
+        <h1 class="hero-title">KYOKUSHIN<br><em>CASTELLÓN</em></h1>
+        <p class="hero-sub">
+          El dojo donde se forjan campeones. Entrenamos Kyokushin, Kickboxing, Muay Thai, MMA y Lowkick bajo la dirección del Nº&nbsp;1 del ranking mundial.
+        </p>
+        <div class="hero-cta">
+          <a href="contacto.html" class="btn-primary">Únete al dojo</a>
+          <a href="sensei.html" class="btn-ghost">Conoce al Sensei →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EL CLUB -->
+  <section id="club">
+    <div class="club-layout">
+      <img
+        class="club-img"
+        src="img/foto-05.jpg"
+        alt="Entrenamiento en el dojo"
+        loading="lazy"
+      >
+      <div class="club-text">
+        <span class="section-label">El Club</span>
+        <h2>MÁS QUE UN DOJO</h2>
+        <p class="body-text">
+          Kyokushin Castellón nació de la pasión por las artes marciales reales. Aquí no hay atajos: entrenamos duro, competimos al más alto nivel y crecemos juntos como comunidad.
+        </p>
+        <blockquote>
+          "El vídeo del combate supera ya 1,6 millones de visualizaciones en apenas dos días."
+        </blockquote>
+        <p class="body-text">
+          Nuestro club es la prueba de que desde Castellón se puede llegar a lo más alto. Formamos a luchadores de todas las edades y niveles, desde principiantes hasta competidores que ganan en su debut.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCIPLINAS -->
+  <section class="disciplinas" id="disciplinas">
+    <span class="section-label">Lo que entrenamos</span>
+    <h2>DISCIPLINAS</h2>
+    <div class="disc-list">
+      <div class="disc-item">
+        <span class="disc-num">01</span>
+        <span class="disc-name">Kyokushin Karate</span>
+        <span class="disc-desc">El karate de contacto total. Disciplina, resistencia y golpeo real.</span>
+      </div>
+      <div class="disc-item">
+        <span class="disc-num">02</span>
+        <span class="disc-name">Kickboxing</span>
+        <span class="disc-desc">Puños y patadas en combinación. Técnica y potencia al máximo nivel.</span>
+      </div>
+      <div class="disc-item">
+        <span class="disc-num">03</span>
+        <span class="disc-name">Muay Thai</span>
+        <span class="disc-desc">El arte de las ocho armas. Codos, rodillas y clínch de élite.</span>
+      </div>
+      <div class="disc-item">
+        <span class="disc-num">04</span>
+        <span class="disc-name">MMA</span>
+        <span class="disc-desc">Artes marciales mixtas. Golpeo y lucha integrados en un solo sistema.</span>
+      </div>
+      <div class="disc-item">
+        <span class="disc-num">05</span>
+        <span class="disc-name">Lowkick Championship</span>
+        <span class="disc-desc">La disciplina donde somos Nº&nbsp;1 del ranking mundial. Entrenamos para ganar.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+
+    const bg1     = document.getElementById('hero-bg-1');
+    const bg2     = document.getElementById('hero-bg-2');
+    const content = document.querySelector('.hero-content');
+    const totalScroll = window.innerHeight * 2;
+    const phase1End = 0.45;
+
+    function onScroll() {
+      const p = Math.min(window.scrollY / totalScroll, 1);
+
+      if (p <= phase1End) {
+        // Fase 1: primera imagen se desvanece
+        const p1 = p / phase1End;
+        bg1.style.opacity       = 1 - p1;
+        bg2.style.opacity       = 0;
+        content.style.opacity   = 0;
+        content.style.transform = 'translateY(60px)';
+      } else {
+        // Fase 2: segunda imagen + texto entran juntos
+        const p2 = (p - phase1End) / (1 - phase1End);
+        bg1.style.opacity       = 0;
+        bg2.style.opacity       = p2;
+        content.style.opacity   = p2;
+        content.style.transform = `translateY(${60 - p2 * 60}px)`;
+      }
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+
+</body>
+</html>

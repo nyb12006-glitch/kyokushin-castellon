@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería — Kyokushin Castellón</title>
+  <meta name="description" content="Galería de fotos del club Kyokushin Castellón. Combates, entrenamientos y competiciones.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="sensei.html">El Sensei</a></li>
+      <li><a href="galeria.html" class="active">Galería</a></li>
+      <li><a href="noticias.html">Noticias</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MINI HERO -->
+  <div class="mini-hero">
+    <span class="eyebrow">Combates · Entrenamientos · Competiciones</span>
+    <h1>GALERÍA</h1>
+  </div>
+
+  <!-- GALERÍA -->
+  <section>
+    <div class="gallery-grid">
+      <img src="img/foto-01.jpg" alt="Pedro Eugenio Granjo en combate" loading="lazy">
+      <img src="img/foto-02.jpg" alt="Combate Lowkick Championship" loading="lazy">
+      <img src="img/foto-03.jpg" alt="Gala YoSoyNoticia 2026" loading="lazy">
+      <img src="img/foto-04.jpg" alt="Gala YoSoyNoticia 2026" loading="lazy">
+      <img src="img/foto-05.jpg" alt="Alumnos debut Lowkick Championship" loading="lazy">
+      <img src="img/foto-06.jpg" alt="Alumnos debut Lowkick" loading="lazy">
+      <img src="img/foto-07.jpg" alt="Pedro Eugenio Granjo campeón ranking mundial" loading="lazy">
+      <img src="img/foto-08.jpg" alt="Curso Referee Paul Nichols" loading="lazy">
+      <img src="img/foto-09.jpg" alt="Rey del Lowkick español" loading="lazy">
+      <img src="img/foto-10.jpg" alt="Lowkick Championship" loading="lazy">
+      <img src="img/foto-11.jpg" alt="Entrenamiento dojo" loading="lazy">
+      <img src="img/foto-04.jpg" alt="Gala artes marciales" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

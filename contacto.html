@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Kyokushin Castellón</title>
+  <meta name="description" content="Contacta con el club Kyokushin Castellón. C/ Hermanos Vilafaña 7, junto al Estadio Castalia. Tel: 671 450 514 / 605 117 534.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="sensei.html">El Sensei</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="noticias.html">Noticias</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MINI HERO -->
+  <div class="mini-hero">
+    <span class="eyebrow">Ven a entrenar</span>
+    <h1>CONTACTO</h1>
+  </div>
+
+  <!-- CONTACTO -->
+  <section>
+    <div class="contacto-layout">
+      <div>
+        <div class="info-block">
+          <span class="info-label">Dirección</span>
+          <span class="info-value">C/ Hermanos Vilafaña nº 7<br>Castellón de la Plana<br><span style="color:var(--muted); font-size:0.9rem;">Junto al Estadio Castalia</span></span>
+        </div>
+        <div class="info-block">
+          <span class="info-label">Teléfonos</span>
+          <span class="info-value">
+            <a href="tel:+34671450514" style="color:#fff; display:block;">671 450 514</a>
+            <a href="tel:+34605117534" style="color:#fff; display:block; margin-top:0.3rem;">605 117 534</a>
+          </span>
+        </div>
+        <div class="info-block">
+          <span class="info-label">Patrocinadores</span>
+          <span class="info-value" style="font-size:0.95rem; color:var(--muted);">
+            <a href="https://danvaletudo.com" target="_blank" rel="noopener" style="color:var(--muted); display:block;">DAN Valetudo — danvaletudo.com</a>
+            <a href="https://ichibanmae.com/shop" target="_blank" rel="noopener" style="color:var(--muted); display:block; margin-top:0.4rem;">Ichiban — ichibanmae.com</a>
+          </span>
+        </div>
+      </div>
+
+      <div class="mapa-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3075.3!2d-0.0608!3d39.9862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5ffe07c4f0f0f0%3A0x0!2sCalle+Hermanos+Vila%C3%B1fa+7%2C+Castell%C3%B3n+de+la+Plana!5e0!3m2!1ses!2ses!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación Kyokushin Castellón"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

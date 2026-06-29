@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias — Kyokushin Castellón</title>
+  <meta name="description" content="Últimas noticias del club Kyokushin Castellón. Resultados, competiciones y eventos.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="sensei.html">El Sensei</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="noticias.html" class="active">Noticias</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MINI HERO -->
+  <div class="mini-hero">
+    <span class="eyebrow">Lo último del club</span>
+    <h1>NOTICIAS</h1>
+  </div>
+
+  <!-- NOTICIAS -->
+  <section>
+    <div class="noticias-list">
+
+      <!-- Noticia 1 -->
+      <div class="noticia">
+        <img
+          class="noticia-img"
+          src="img/foto-03.jpg"
+          alt="Gala YoSoyNoticia 2026"
+          loading="lazy"
+        >
+        <div>
+          <span class="noticia-fecha">28 Mayo 2026</span>
+          <h3>GALA YOSOYNOTICIA 2026</h3>
+          <p>
+            Pedro Eugenio Granjo recibió el reconocimiento de la Gala YoSoyNoticia 2026, uno de los premios más destacados del deporte y la cultura en la Comunitat Valenciana. Un hito que premia el trabajo de años y la trayectoria de un luchador que ha llevado el nombre de Castellón al mundo entero.
+          </p>
+          <a href="noticias/gala-yosoynoticia-2026.html" class="leer-mas">Leer más →</a>
+        </div>
+      </div>
+
+      <!-- Noticia 2 -->
+      <div class="noticia">
+        <img
+          class="noticia-img"
+          src="img/foto-01.jpg"
+          alt="Alumnos debut Lowkick Championship"
+          loading="lazy"
+        >
+        <div>
+          <span class="noticia-fecha">12 Mayo 2026</span>
+          <h3>LOS ALUMNOS DEL REY GANAN EN SU DEBUT</h3>
+          <p>
+            Anthuan Franco y Eduardo Gómez (Edu) debutaron en el Lowkick Championship en Valencia y se trajeron el oro a casa. Dos victorias contundentes que confirman que el dojo no solo produce al mejor luchador de España — también forma a los que vendrán. El primer lowkick de Edu fue definitivo desde el minuto uno.
+          </p>
+          <a href="noticias/alumnos-debut-lowkick.html" class="leer-mas">Leer más →</a>
+        </div>
+      </div>
+
+      <!-- Noticia 3 -->
+      <div class="noticia">
+        <img
+          class="noticia-img"
+          src="img/foto-02.jpg"
+          alt="3ª defensa cinturón Lowkick Championship"
+          loading="lazy"
+        >
+        <div>
+          <span class="noticia-fecha">11 Marzo 2026</span>
+          <h3>TERCERA DEFENSA DEL CINTURÓN — EL REY SIGUE INVICTO</h3>
+          <p>
+            Pedro Eugenio Granjo defendió por tercera vez consecutiva su cinturón de Lowkick Championship, reafirmando su posición como número uno del ranking mundial. El combate fue seguido en redes sociales por cientos de miles de personas y el vídeo oficial superó los 1,6 millones de visualizaciones en apenas 48 horas.
+          </p>
+          <a href="noticias/tercera-defensa-cinturon.html" class="leer-mas">Leer más →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

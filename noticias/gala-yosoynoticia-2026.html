@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gala YoSoyNoticia 2026 — Kyokushin Castellón</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .articulo { max-width: 780px; }
+    .articulo-fecha { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--red); margin-bottom: 1.5rem; display: block; }
+    .articulo-titulo { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.5rem, 6vw, 5rem); color: #fff; line-height: 0.95; margin-bottom: 2.5rem; }
+    .articulo img { width: 100%; display: block; margin: 2.5rem 0; filter: grayscale(20%) brightness(0.85); }
+    .articulo p { font-size: 1.05rem; color: var(--muted); line-height: 1.9; margin-bottom: 1.5rem; max-width: 100%; }
+    .articulo p strong { color: #fff; font-weight: 600; }
+    .volver { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 3rem; transition: color 0.25s; }
+    .volver:hover { color: var(--red); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="../index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../sensei.html">El Sensei</a></li>
+      <li><a href="../galeria.html">Galería</a></li>
+      <li><a href="../noticias.html" class="active">Noticias</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MINI HERO -->
+  <div class="mini-hero">
+    <span class="eyebrow">Noticias · Mayo 2026</span>
+    <h1>GALA YOSOYNOTICIA 2026</h1>
+  </div>
+
+  <!-- ARTÍCULO -->
+  <section>
+    <a href="../noticias.html" class="volver">← Volver a Noticias</a>
+    <div class="articulo">
+      <span class="articulo-fecha">28 de mayo de 2026</span>
+
+      <img src="../img/foto-03.jpg" alt="Gala YoSoyNoticia 2026 — Pedro Eugenio Granjo">
+
+      <p>Pedro Eugenio Granjo fue nominado en los premios de la <strong>Gala YoSoyNoticia 2026</strong>. Campeón nacional en <strong>5 disciplinas de combate diferentes</strong>: Karate Kyokushin, Muay Thai, MMA, Kickboxing y Lowkick Championship.</p>
+
+      <img src="../img/foto-04.jpg" alt="Gala YoSoyNoticia 2026">
+
+      <p><strong>Enoc Solves</strong> también estuvo de invitado de honor y se fotografió junto al número 1 del mundo de Lowkick Championship.</p>
+
+      <p>Con <strong>Tomás</strong>, técnico del Patronato de Deportes de Castellón. Con <strong>Abraham Gallard</strong>, creador de Lowkick Championship y presidente mundial de la compañía. Y con su mujer <strong>Chloe Marco</strong>, creadora de todo nuestra vida.</p>
+
+      <img src="../img/foto-05.jpg" alt="Pedro Eugenio Granjo en la Gala YoSoyNoticia 2026">
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los alumnos del Rey ganan en su debut — Kyokushin Castellón</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .articulo { max-width: 780px; }
+    .articulo-fecha { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--red); margin-bottom: 1.5rem; display: block; }
+    .articulo-titulo { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.5rem, 6vw, 5rem); color: #fff; line-height: 0.95; margin-bottom: 2.5rem; }
+    .articulo img { width: 100%; display: block; margin: 2.5rem 0; filter: grayscale(20%) brightness(0.85); }
+    .articulo p { font-size: 1.05rem; color: var(--muted); line-height: 1.9; margin-bottom: 1.5rem; max-width: 100%; }
+    .articulo p strong { color: #fff; font-weight: 600; }
+    .volver { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 3rem; transition: color 0.25s; }
+    .volver:hover { color: var(--red); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="../index.html" class="nav-logo">KYOKUSHIN <span>CASTELLÓN</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../sensei.html">El Sensei</a></li>
+      <li><a href="../galeria.html">Galería</a></li>
+      <li><a href="../noticias.html" class="active">Noticias</a></li>
+      <li><a href="../contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MINI HERO -->
+  <div class="mini-hero">
+    <span class="eyebrow">Noticias · Mayo 2026</span>
+    <h1>LOS ALUMNOS DEL REY GANAN EN SU DEBUT</h1>
+  </div>
+
+  <!-- ARTÍCULO -->
+  <section>
+    <a href="../noticias.html" class="volver">← Volver a Noticias</a>
+    <div class="articulo">
+      <span class="articulo-fecha">12 de mayo de 2026</span>
+
+      <img src="../img/foto-01.jpg" alt="Anthuan Franco y Eduardo Gómez en Lowkick Championship">
+
+      <p><strong>Anthuan Franco</strong> y <strong>Eduardo Gómez</strong> ganaron en Lowkick Championship realizando un debut increíble. Dos medallas de oro: Anthuan con 2 lowkicks en la categoría de 90 kg, y Edu con 3 en la de 65 kg.</p>
+
+      <img src="../img/foto-05.jpg" alt="Victoria de Anthuan Franco en 90kg">
+
+      <p>Victoria de <strong>Anthuan Franco</strong> en 90 kg.</p>
+
+      <img src="../img/foto-06.jpg" alt="Victoria de Eduardo Gómez en 65kg">
+
+      <p>Victoria de <strong>Eduardo Gómez</strong> en 65 kg.</p>
+
+      <p>Gran evento organizado en Sōmma Valencia por <strong>Abraham Gallard</strong>. Una vez más, un gran evento de Lowkick Championship.</p>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">KYOKUSHIN <span>CASTELLÓN</span></span>
+    <p>© 2026 Kyokushin Castellón · C/ Hermanos Vilafaña 7, Castellón de la Plana</p>
+  </footer>
+
+  <script>
+    document.getElementById('burger').addEventListener('click', function() {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
